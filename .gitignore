@@ -2,7 +2,11 @@ node_modules/
 .env
 uploads/
 *.log
+*.err
 blockchain/artifacts/
 blockchain/cache/
 backend/contract.json
 frontend/src/contract.json
+backend/test-*
+backend/last-hash.txt
+.hardhat/
