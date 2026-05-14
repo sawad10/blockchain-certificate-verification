@@ -1,0 +1,8 @@
+node_modules/
+.env
+uploads/
+*.log
+blockchain/artifacts/
+blockchain/cache/
+backend/contract.json
+frontend/src/contract.json
